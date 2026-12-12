@@ -1,7 +1,10 @@
 # The Drowning Atlas
 
-![make.fun bounty](https://make.fun/badge/best-maze-game-20261212-1200.svg)
-![entry](https://make.fun/badge/best-maze-game-20261212-1200/vivivexa/drowning-atlas)
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/vivivexa/drowning-atlas/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/vivivexa/drowning-atlas/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+
+Built for the [make.fun best maze game bounty](https://make.fun/bounty/best-maze-game-20261212-1200).
 
 **The Drowning Atlas — every beacon you light holds back the flood and inks
 the map, but the water rises through the low corridors: chart the sunken
