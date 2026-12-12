@@ -11,6 +11,14 @@
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+//
+// The Drowning Atlas — entrypoint catatan penulis:
+// Program ini hanya menyerahkan artefak yang sudah dibangun di game/ dan
+// screenshots/; ia tidak mengubah isi game, urutan screenshot, atau dossier.
+// Judul di bawah dipakai untuk log ringkasan lokal agar run yang diperiksa
+// mudah dikenali, tanpa ikut tertulis ke file output mana pun.
+const ENTRY_TITLE = 'The Drowning Atlas';
+const ENTRY_KIND = 'timed maze with a flooding atlas and a filling map';
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
@@ -43,6 +51,9 @@ try {
     join(out, 'dossier.json'),
     buildDossier(out, caps),
   );
+  // Ringkasan penulis: tiga keluaran yang diserahkan selalu game/,
+  // screenshots/, dan dossier.json; baris ini hanya ke stdout lokal.
+  console.log(`${ENTRY_TITLE} (${ENTRY_KIND}): wrote game/, screenshots/, dossier.json to ${out}`);
 } catch (err) {
   if (!(err instanceof DossierError)) throw err;
   // buildDossier stops at its first refusal; print every one, each path with the cap it is over, and exit 1. The
